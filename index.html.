@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nama Kamu</title>
+<style>
+body{margin:0;min-height:100vh;background:#1d2457;color:#f5efe0;font:400 16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;justify-content:center}
+main{width:100%;max-width:480px;padding:48px 20px;text-align:center}
+.av{width:84px;height:84px;margin:0 auto 14px;border-radius:50%;background:#f5efe0;display:flex;align-items:center;justify-content:center;font-size:40px}
+h1{margin:0 0 6px;font-size:24px}
+p{margin:0 0 28px;opacity:.85}
+a{display:block;margin:0 0 12px;padding:15px 18px;border-radius:14px;background:#f5efe0;color:#1d2457;text-decoration:none;font-weight:600}
+a:hover{transform:translateY(-2px)}a:focus-visible{outline:3px solid #f5efe0;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<div class="av">🌿</div>
+<h1>Nama Kamu</h1>
+<p>Pembuat konten dan penjual kerajinan dari Batam. Temukan semua tautanku di sini.</p>
+<a href="https://example.com/toko" target="_blank" rel="noopener noreferrer">Toko online</a>
+<a href="https://instagram.com/namakamu" target="_blank" rel="noopener noreferrer">Instagram</a>
+<a href="https://youtube.com/@namakamu" target="_blank" rel="noopener noreferrer">Video terbaru di YouTube</a>
+</main>
+</body>
+</html>
